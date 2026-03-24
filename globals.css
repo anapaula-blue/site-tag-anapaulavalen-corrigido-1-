@@ -1,0 +1,54 @@
+export default function Home() {
+  return (
+    <main className="page">
+      <section className="hero">
+        <span className="eyebrow">Psicóloga | Neurociência | Mindfulness</span>
+        <h1>Ana Paula Valen</h1>
+        <p className="lead">
+          Cuidado psicológico com escuta sensível, ciência e profundidade para quem deseja
+          viver com mais clareza, regulação emocional e presença.
+        </p>
+
+        <div className="actions">
+          <a
+            className="button primary"
+            href="https://wa.me/5511989451736"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Fale comigo no WhatsApp
+          </a>
+          <a className="button secondary" href="#sobre">
+            Conheça meu trabalho
+          </a>
+        </div>
+      </section>
+
+      <section id="sobre" className="card-grid">
+        <article className="card">
+          <h2>Atendimento com direção</h2>
+          <p>
+            Um espaço de acolhimento e estratégia para compreender ansiedade, sobrecarga,
+            emoções intensas e padrões que pedem cuidado.
+          </p>
+        </article>
+
+        <article className="card">
+          <h2>Base em neurociência</h2>
+          <p>
+            A mente não precisa ser tratada no escuro. O trabalho integra compreensão do corpo,
+            do sistema nervoso e da experiência emocional.
+          </p>
+        </article>
+
+        <article className="card">
+          <h2>Mindfulness com profundidade</h2>
+          <p>
+            Presença não é fugir da dor. É aprender a sustentar a vida com mais consciência,
+            menos impulsividade e mais paz interna.
+          </p>
+        </article>
+      </section>
+    </main>
+  );
+}
